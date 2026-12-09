@@ -413,13 +413,7 @@ Issues and pull requests are welcome where enabled. For substantial changes, des
 
 This project is released under the **Apache License 2.0**. See [`LICENSE`](LICENSE).
 
-## Acknowledgements
 
-Based on the original [ATLAS-Enterprise-AI](https://github.com/entbappy/ATLAS-Enterprise-AI) project by Bappy Ahmed ([@entbappy](https://github.com/entbappy)).
-
----
-
-<div align="center">
 
 **Atlas Enterprise AI** — Practical enterprise RAG engineering, from local development to AWS CI/CD.
 
